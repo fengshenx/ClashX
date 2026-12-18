@@ -126,11 +126,5 @@
 		<key>com.ming.clashx.ProxyConfigHelper</key>
 		<string>anchor apple generic and identifier "com.ming.clashx.ProxyConfigHelper" and (certificate leaf[field.1.2.840.113635.100.6.1.9] /* exists */ or certificate 1[field.1.2.840.113635.100.6.2.6] /* exists */ and certificate leaf[field.1.2.840.113635.100.6.1.13] /* exists */ and certificate leaf[subject.OU] = __APPLE_TEAM_ID__)</string>
 	</dict>
-	<key>SUDisallowSelectChannel</key>
-	<false/>
-	<key>SUPublicEDKey</key>
-	<string>O+gNSh16a5FEGHwPrffpFzE35WbN/wjOctobXqHrUWU=</string>
-	<key>SUFeedURL</key>
-	<string>https://clashx-pro.github.io/ClashX/appcast.xml</string>
 </dict>
 </plist>

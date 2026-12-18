@@ -17,7 +17,6 @@ PODS:
   - RxRelay (6.9.0):
     - RxSwift (= 6.9.0)
   - RxSwift (6.9.0)
-  - Sparkle (2.9.6)
   - Starscream (3.1.1)
   - SwiftFormat/CLI (0.63.1)
   - SwiftLint (0.65.1)
@@ -33,7 +32,6 @@ DEPENDENCIES:
   - LetsMove
   - RxCocoa (~> 6.0)
   - RxSwift (~> 6.0)
-  - Sparkle (~> 2.0)
   - Starscream (= 3.1.1)
   - SwiftFormat/CLI (~> 0.49)
   - SwiftLint
@@ -50,7 +48,6 @@ SPEC REPOS:
     - RxCocoa
     - RxRelay
     - RxSwift
-    - Sparkle
     - Starscream
     - SwiftFormat
     - SwiftLint
@@ -66,12 +63,11 @@ SPEC CHECKSUMS:
   RxCocoa: ac16414696ae706516be3e1ab00fcce5bdc9be8a
   RxRelay: 6b0c930e5cef57d5fe2032571e5e65b78e3cbdb1
   RxSwift: 31649ace6aceeb422e16ff71c60804f9c3281ed9
-  Sparkle: b8c9cf4ced217ffc708a1ca5f988a7ba877658db
   Starscream: 4bb2f9942274833f7b4d296a55504dcfc7edb7b0
   SwiftFormat: 28cc555cfafcac7b75ee4d5a981c676380c37c0e
   SwiftLint: 7d51ad56923e88694cee5ca806dbbab30f85eaaa
   SwiftyJSON: f5b1bf1cd8dd53cd25887ac0eabcfd92301c6a5a
 
-PODFILE CHECKSUM: b1d3af4c0f20b802780dbd5110d9e1df716ae9ec
+PODFILE CHECKSUM: 0ec6d4fd0a51da70c09d936698e9a5d61b31bf81
 
 COCOAPODS: 1.17.0
