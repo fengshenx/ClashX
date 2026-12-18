@@ -9,8 +9,8 @@ post_install do |installer|
       end
 
       # Ensure minimum deployment target
-      if config.build_settings['MACOSX_DEPLOYMENT_TARGET'] == '' || Gem::Version.new(config.build_settings['MACOSX_DEPLOYMENT_TARGET']) < Gem::Version.new("10.14")
-        config.build_settings['MACOSX_DEPLOYMENT_TARGET'] = '10.14'
+      if config.build_settings['MACOSX_DEPLOYMENT_TARGET'] == '' || Gem::Version.new(config.build_settings['MACOSX_DEPLOYMENT_TARGET']) < Gem::Version.new("12.0")
+        config.build_settings['MACOSX_DEPLOYMENT_TARGET'] = '12.0'
       end
 
     end
@@ -18,7 +18,7 @@ post_install do |installer|
 end
 
 target 'ClashX' do
-  platform :osx, '10.14'
+  platform :osx, '12.0'
   inhibit_all_warnings!
   use_modular_headers!
   pod 'LetsMove'

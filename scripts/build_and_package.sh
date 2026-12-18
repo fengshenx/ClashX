@@ -72,8 +72,8 @@ xcodebuild -exportArchive \
   -exportOptionsPlist "$BUILD_DIR/ExportOptions.plist" \
   -exportPath "$BUILD_DIR"
 
-# Xcode embeds x86_64-only copies of the Swift standard library for the 10.14
-# back-deployment target. The arm64 build loads the system runtime instead, so
+# Xcode embeds x86_64-only copies of the Swift standard library for older
+# back-deployment targets. The arm64 build loads the system runtime instead, so
 # those copies are dead weight (~11 MB) - drop them and re-sign the app.
 echo "==> Stripping x86_64-only Swift runtime copies..."
 for f in "$BUILD_DIR/ClashX.app/Contents/Frameworks"/*; do

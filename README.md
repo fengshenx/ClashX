@@ -45,7 +45,7 @@ ClashX aims to provide a simple and lightweight proxy client with an intuitive i
 - Support for Shadowsocks/ShadowsocksR/Vmess/VLESS (Reality, XTLS Vision)/Trojan/Hysteria/Hysteria2/TUIC/Snell/Socks5/HTTP/WireGuard/SSH protocols
 - Proxy core: [mihomo](https://github.com/MetaCubeX/mihomo) (Clash.Meta)
 - Netfilter TCP redirect support
-- macOS 10.14+ compatibility
+- macOS 12.0+ compatibility
 - **macOS 15+ (Sequoia) support with compatibility fixes**
 
 ## 📥 Installation
@@ -58,7 +58,7 @@ Download from the [Releases](https://github.com/charlessnow/ClashX/releases) pag
 
 ### Prerequisites
 
-- macOS 10.14 or later
+- macOS 12.0 or later
 - Xcode 15.0+
 - Python 3
 - Golang 1.21+

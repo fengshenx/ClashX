@@ -24,8 +24,8 @@ open ClashX.xcworkspace
 xcodebuild -workspace ClashX.xcworkspace -scheme ClashX -configuration Debug build
 
 # Package a signed + notarized DMG (needs SIGN_IDENTITY and NOTARY_PROFILE env vars).
-# It also strips the dead x86_64 Swift runtime copies Xcode embeds for the 10.14
-# back-deployment target, which the arm64 build never loads.
+# It also strips the dead x86_64 Swift runtime copies Xcode embeds for older
+# back-deployment targets, which the arm64 build never loads.
 ./scripts/build_and_package.sh
 
 # Lint check via Fastlane (used in CI for PRs)
@@ -68,8 +68,7 @@ The most important architectural detail: the Clash proxy engine is Go code compi
 
 ### macOS Compatibility
 
-- Deployment target: macOS 10.14
-- Dashboard/connections view requires macOS 10.15+ (`@available` checks)
+- Deployment target: macOS 12.0
 - SMJobBless helper uses new authorization flow on macOS 13+, with legacy fallback
 
 ## Configuration Paths

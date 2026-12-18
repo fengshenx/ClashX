@@ -44,7 +44,7 @@ ClashX 旨在提供一个简单轻量化的代理客户端，具有直观的用�
 - 支持 Shadowsocks/ShadowsocksR/Vmess/VLESS（Reality、XTLS Vision）/Trojan/Hysteria/Hysteria2/TUIC/Snell/Socks5/HTTP/WireGuard/SSH 协议
 - 内核为 [mihomo](https://github.com/MetaCubeX/mihomo)（Clash.Meta）
 - 支持 Netfilter TCP 重定向
-- 支持 macOS 10.14+
+- 支持 macOS 12.0+
 - **支持 macOS 15+ (Sequoia) 并修复兼容性问题**
 
 ## 📥 安装
@@ -57,7 +57,7 @@ ClashX 旨在提供一个简单轻量化的代理客户端，具有直观的用�
 
 ### 环境要求
 
-- macOS 10.14 或更高版本
+- macOS 12.0 或更高版本
 - Xcode 15.0+
 - Python 3
 - Golang 1.21+
