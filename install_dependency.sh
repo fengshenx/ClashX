@@ -28,8 +28,15 @@ fi
 
 if [ -d "dashboard/.git" ]; then
     cd dashboard
-    rm -rf manifest.webmanifest CNAME .git
+    # Drop the service worker: newer WebKit rejects navigation responses served
+    # by a service worker with redirects (index.html redirects to ./).
+    rm -rf manifest.webmanifest CNAME registerSW.js sw.js .git
     cd ..
+fi
+
+# Do not register a service worker from the dashboard page
+if [ -f "dashboard/index.html" ]; then
+    sed -i '' 's|<script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script>||' dashboard/index.html
 fi
 
 # Fix hardcoded API URL in dashboard to auto-detect from window.location
